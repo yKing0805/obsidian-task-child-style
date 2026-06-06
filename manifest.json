@@ -1,0 +1,9 @@
+{
+  "id": "task-child-style",
+  "name": "Task Child Style",
+  "version": "0.0.1",
+  "minAppVersion": "0.0.1",
+  "description": "已完成任务及其子项显示为灰色文字、无删除线，标签和链接统一变色",
+  "author": "Cyan",
+  "isDesktopOnly": false
+}
